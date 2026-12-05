@@ -1,0 +1,32 @@
+.home-ticker-container {
+  display: block;
+}
+
+.home-ticker {
+  color: var(--color-accent);
+  padding: 12px 0;
+  overflow: hidden;
+  background: var(--color-primary);
+  border-bottom: var(--divider-value);
+}
+
+.home-ticker-track {
+  gap: var(--spacing-xl);
+  width: max-content;
+  display: flex;
+  animation: home-marquee 30s linear infinite;
+  font-size: var(--font-size-lg);
+  font-family: var(--font-family-heading);
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+@keyframes home-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
