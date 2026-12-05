@@ -1,0 +1,16 @@
+---
+import Footer from "../components/Footer.jsx";
+import Layout from "../layouts/Layout.astro";
+import Navigation from "../components/Navigation.jsx";
+import NewsletterSignup from "../components/NewsletterSignup.jsx";
+import SaveTheDate from "../components/SaveTheDate.jsx";
+import Ticker from "../components/Ticker.jsx";
+import Upcoming from "../components/Upcoming.jsx";
+---
+
+<Layout>
+	<Upcoming client:load />
+	<Ticker />
+	<SaveTheDate />
+	<NewsletterSignup client:only />
+</Layout>

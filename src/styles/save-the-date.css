@@ -1,0 +1,80 @@
+.save-the-date {
+  padding: var(--spacing-2xl) 0 var(--spacing-3xl);
+  position: relative;
+  background: linear-gradient(172deg, var(--color-surface) 0 38%, var(--color-secondary) 38% 100%);
+  border-top: var(--divider-value);
+}
+
+.save-the-date-inner {
+  position: relative;
+}
+
+.save-the-date-under {
+  top: 22px;
+  left: calc(var(--spacing-xl) + 22px);
+  right: calc(var(--spacing-xl) - 22px);
+  border: 3px solid var(--color-border);
+  bottom: -22px;
+  position: absolute;
+  background: var(--color-accent);
+}
+
+.save-the-date-card {
+  gap: var(--spacing-md);
+  color: var(--color-surface);
+  border: 3px solid var(--color-border);
+  display: flex;
+  padding: var(--spacing-2xl);
+  z-index: 1;
+  position: relative;
+  background: var(--color-primary);
+  transition: transform 0.15s ease;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.save-the-date-card:hover {
+  transform: translate(-4px, -4px);
+}
+
+.save-the-date-kicker {
+  color: var(--color-accent);
+  font-size: var(--font-size-xl);
+  font-family: var(--font-family-body);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.save-the-date-title {
+  font-size: clamp(2.6rem, 1rem + 4.6vw, 5.6rem);
+  font-family: var(--font-family-heading);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+}
+
+.save-the-date-details {
+  font-size: var(--font-size-xl);
+}
+
+@media(max-width: 767px) {
+  .save-the-date-under {
+    top: 12px;
+    left: calc(var(--spacing-md) + 12px);
+    right: calc(var(--spacing-md) - 12px);
+    bottom: -12px;
+  }
+  .save-the-date-card {
+    padding: var(--spacing-lg);
+  }
+  .save-the-date-kicker {
+    font-size: var(--font-size-lg);
+  }
+  .save-the-date-details {
+    font-size: var(--font-size-lg);
+  }
+}
+

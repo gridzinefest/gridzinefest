@@ -1,0 +1,130 @@
+.countdown-wrapper {
+  padding: var(--spacing-lg) var(--spacing-lg) 0 0;
+  position: relative;
+  max-width: 45vw;
+}
+
+.countdown-tape-a {
+  top: 6px;
+  left: -18px;
+  transform: rotate(-24deg);
+}
+
+.countdown-tape-b {
+  top: 52%;
+  left: -34px;
+  width: 110px;
+  transform: rotate(-72deg);
+}
+
+.countdown-frame {
+  border: 3px solid var(--color-border);
+  z-index: 1;
+  position: relative;
+  transform: rotate(-1.5deg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-level-3);
+  max-width: max-content;
+}
+
+.countdown-image-container {
+  overflow: hidden;
+  background: var(--color-surface-elevated);
+  border-bottom: 3px solid var(--color-border);
+}
+
+.countdown-image {
+  width: 634px;
+  height: 346px;
+  object-fit: cover;
+}
+
+.countdown-container {
+  color: var(--color-surface);
+  padding: 14px 20px 16px;
+  background: var(--color-primary);
+}
+
+.countdown-header {
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family-body);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.countdown-digits {
+  gap: 10px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.countdown-unit {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.countdown-unit-num {
+  color: var(--color-accent);
+  display: block;
+  font-size: clamp(2.2rem, 1rem + 2.6vw, 3.4rem);
+  min-width: 2ch;
+  text-align: center;
+  font-family: var(--font-family-heading);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-unit-name {
+  font-size: var(--font-size-xs);
+  font-family: var(--font-family-body);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.countdown-colon {
+  color: var(--color-secondary);
+  font-size: clamp(2rem, 1rem + 2vw, 3rem);
+  font-family: var(--font-family-heading);
+  line-height: 1;
+}
+
+.countdown-sticker {
+  gap: 10px;
+  top: 0;
+  right: 0;
+  display: flex;
+  z-index: 2;
+  position: absolute;
+  align-items: flex-end;
+  flex-direction: column;
+  pointer-events: none;
+}
+
+.countdown-sticker-image {
+  width: 200px;
+  transform: rotate(-13deg);
+  object-fit: cover;
+  padding-top: 20px;
+}
+
+@media(max-width: 991px) {
+  .countdown-wrapper {
+    max-width: 560px;
+  }
+}
+
+@media(max-width: 767px) {
+  .countdown-wrapper {
+    padding: var(--spacing-md) var(--spacing-sm) 0 0;
+    max-width: 85vw;
+  }
+  .countdown-container {
+    padding: 12px 14px;
+  }
+  .countdown-digits {
+    gap: 6px;
+  }
+}

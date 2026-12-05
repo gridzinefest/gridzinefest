@@ -1,0 +1,132 @@
+---
+import Footer from "../components/Footer.jsx";
+import Navigation from "../components/Navigation.jsx";
+import "../styles/style.css";
+
+const { title } = Astro.props;
+const titleFmt = title ? `Grid Zine Fest | ${title}` : "Grid Zine Fest";
+
+const desc = "The coolest, queerest zine fest in Salt Lake City, Utah";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+    <title>{titleFmt}</title>
+    <meta
+      name="description"
+      content={desc}
+    />
+    <meta property="og:title" content={titleFmt} />
+    <meta
+      property="og:description"
+      content={desc}
+    />
+    <meta
+      property="og:image"
+      content="/grid_logo_20241.png"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:title" content={titleFmt} />
+    <meta
+      name="twitter:description"
+      content={desc}
+    />
+    <meta
+      name="twitter:image"
+      content="/grid_logo_20241.png"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="shortcut icon"
+      href="/favicon_grid1.png"
+      type="image/png"
+      sizes="32x32"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200;300;400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <style data-tag="font-fallbacks">
+      @font-face {
+        font-family: Inter Fallback;
+        src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo"), local("Roboto"), local("Roboto-Regular");
+        size-adjust: 106.96%;
+        ascent-override: 90.6%;
+        descent-override: 22.53%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: Noto Sans Fallback;
+        src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo"), local("Roboto"), local("Roboto-Regular");
+        size-adjust: 106.07%;
+        ascent-override: 100.78%;
+        descent-override: 27.62%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: Archivo Black Fallback;
+        src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo"), local("Roboto"), local("Roboto-Regular");
+        size-adjust: 124.12%;
+        ascent-override: 70.74%;
+        descent-override: 16.92%;
+        line-gap-override: 0%;
+      }
+      @font-face {
+        font-family: STIX Two Text Fallback;
+        src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Tinos");
+        size-adjust: 104.65%;
+        ascent-override: 72.82%;
+        descent-override: 22.74%;
+        line-gap-override: 23.89%;
+      }
+      @font-face {
+        font-family: Inconsolata Fallback;
+        src: local("Courier New"), local("CourierNewPSMT"), local("Liberation Mono"), local("Cousine");
+        size-adjust: 83.32%;
+        ascent-override: 103.1%;
+        descent-override: 22.8%;
+        line-gap-override: 0%;
+      }
+    </style>
+	</head>
+
+	<body>
+    <main>
+      <Navigation />
+  		<slot />
+      <Footer />
+    </main>
+	</body>
+</html>
+

@@ -1,0 +1,10 @@
+.newsletter-section {
+  display: flex;
+  justify-content: center;
+  background: var(--color-accent);
+  border-top: 3px solid var(--color-border);
+}
+
+.sender-form-field {
+  margin: 8px 0 2px 0;
+}
