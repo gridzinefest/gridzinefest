@@ -24,7 +24,7 @@ export default function GzfCard({ year, artist, lettering, location, details, li
         class="gzf-card-image"
         loading="eager"
         decoding="async"
-        src={`/posters/gzf-${year}.jpg`}
+        src={`/posters/gzf-${year}-card.jpg`}
         alt={`grid zine event poster ${year}`}
       />
 
