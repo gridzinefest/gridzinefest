@@ -55,7 +55,7 @@ const events = [
     year: 2025,
     artist: {
       name: "Peachy Keen Press",
-      url: "http://www.instagram.com/donnaramone",
+      url: "https://www.instagram.com/peachykeenpress",
     },
     location: {
       name: "Church & State",
@@ -65,7 +65,7 @@ const events = [
   {
     year: 2024,
     artist: {
-      name: "Peachy Keen Press",
+      name: "Donna Ramone",
       url: "http://www.instagram.com/donnaramone",
     },
     location: {
