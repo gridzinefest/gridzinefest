@@ -76,19 +76,27 @@
   object-fit: cover;
 }
 
-@media(max-width: 991px) {
+@media(max-width: 767px) {
   .hc-nav-bar {
-    padding: 8px var(--spacing-md);
-    grid-template-columns: 44px 1fr 44px;
-  }
-  .hc-nav-bar {
-    grid-column: 2;
-    justify-self: center;
+    display: block;
+    padding: 8px var(--spacing-xl);
   }
   .hc-nav-left {
     display: none;
   }
+  .hc-nav-spacer {
+    display: none;
+  }
   .hc-nav-right {
-    grid-column: 3;
+    display: flex;
+    gap: var(--spacing-xs);
+    flex-direction: row;
+    justtify-items: space-between;
+  }
+}
+
+@media(max-width: 367px) {
+  .hc-nav-link {
+    padding: 0 var(--spacing-sm);
   }
 }

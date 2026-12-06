@@ -37,7 +37,7 @@ export default function Navigation() {
                 <Logo />
               </a>
             </div>
-    				<div />
+            <div class="hc-nav-spacer" />
             <div class="hc-nav-right">
               {config.navigationLinks.map(NavLink)}
             </div>
