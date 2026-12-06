@@ -89,9 +89,10 @@
   }
   .hc-nav-right {
     display: flex;
+    width: 100%;
     gap: var(--spacing-xs);
     flex-direction: row;
-    justtify-items: space-between;
+    justify-content: space-between;
   }
 }
 
