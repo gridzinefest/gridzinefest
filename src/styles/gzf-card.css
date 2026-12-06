@@ -1,0 +1,30 @@
+.gzf-card {
+  background: var(--color-surface-elevated);
+  border: 3px solid var(--color-border);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-level-3);
+
+  h2 {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-medium);
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+}
+
+.gzf-card-image {
+  box-sizing: border-box;
+  border: 2px solid var(--color-border);
+  width: 100%;
+  object-fit: cover;
+}
+
+.details {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral);
+}

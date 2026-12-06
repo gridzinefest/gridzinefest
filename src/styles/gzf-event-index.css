@@ -1,0 +1,28 @@
+.gzf-event-index-container {
+  padding: var(--spacing-xl) 0 var(--spacing-xl) 0;
+}
+
+.gzf-event-index-container > .gzf-event-index {
+  padding: 0 var(--spacing-2xl) 0 var(--spacing-xl);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+@media(max-width: 991px) {
+  .gzf-event-index-container > .gzf-event-index {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 623px) {
+  .gzf-event-index-container > .gzf-event-index {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 479px) {
+  .gzf-event-index-container > .gzf-event-index {
+    padding: 0 var(--spacing-xl) 0 var(--spacing-lg);
+  }
+}

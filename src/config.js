@@ -39,12 +39,116 @@ const nextEvent = {
   },
 };
 
+const events = [
+  {
+    year: 2026,
+    artist: {
+      name: "Felix",
+      url: "https://www.instagram.com/thingfromthesky",
+    },
+    location: {
+      name: "Church & State",
+      url: "https://www.cs1893.com/",
+    },
+  },
+  {
+    year: 2025,
+    artist: {
+      name: "Peachy Keen Press",
+      url: "http://www.instagram.com/donnaramone",
+    },
+    location: {
+      name: "Church & State",
+      url: "https://www.cs1893.com/",
+    },
+  },
+  {
+    year: 2024,
+    artist: {
+      name: "Peachy Keen Press",
+      url: "http://www.instagram.com/donnaramone",
+    },
+    location: {
+      name: "Bryant Middle School",
+    },
+  },
+  {
+    year: 2023,
+    artist: {
+      name: "Frances Ngo",
+      url: "https://tinyzoologist.com",
+    },
+    location: {
+      name: "Bryant Middle School",
+    },
+  },
+  {
+    year: 2022,
+    artist: {
+      name: "Juli Huddleston",
+    },
+    location: {
+      name: "Salt Lake Arts Academy",
+      url: "https://www.slarts.org/",
+    },
+  },
+  {
+    year: 2020,
+    artist: {
+      name: "Erin Doyle",
+    },
+    details: "Our 2020 festival was sadly postponed by the COVID-19 pandemic. We are grateful for Razorcake, Salt Lake City Arts Council, and the Center for Cartoon Studies for supporting our work!",
+  },
+  {
+    year: 2019,
+    artist: {
+      name: "Eliza McKinney",
+    },
+    location: {
+      name: "Gallivan Hall",
+    },
+  },
+  {
+    year: 2018,
+    artist: {
+      name: "Maku Mendoza and StencilJam",
+    },
+    location: {
+      name: "PUBLIK SPACE",
+      url: "https://publikcoffee.com/publik-space",
+    },
+  },
+  {
+    year: 2017,
+    artist: {
+      name: "Natalie Allsup-Edwards",
+    },
+    lettering: {
+      name: "Time Guthrie",
+    },
+    details: "Juli Huddleston and Natalie Allsup-Edwards co-founded Grid Zine Fest in 2017.",
+    location: {
+      name: "Salt Lake Arts Academy",
+      url: "https://www.slarts.org/",
+    },
+  },
+];
+
 // ============================================================
 // Defines the links in the navigation bar
 // ============================================================
 const navigationLinks = [
   { text: "Home", path: "/" },
   { text: "About", path: "/about" },
+  {
+    text: "Events",
+    path: "/events",
+    // subpaths: [
+    //   { text: "2026", path: "/events/2026" },
+    //   { text: "2025", path: "/events/2025" },
+    //   { text: "2024", path: "/events/2024" },
+    // ]
+  },
 ];
 
-export default { nextEvent, navigationLinks };
+export default { events, nextEvent, navigationLinks };
