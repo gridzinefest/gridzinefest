@@ -1,0 +1,16 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import GzfEvent from "../../components/GzfEvent.jsx";
+
+export function getStaticPaths() {
+  return [
+    { params: { year: "2026" } },
+  ]
+}
+
+const { year } = Astro.params;
+---
+
+<Layout>
+  <GzfEvent year={year} />
+</Layout>

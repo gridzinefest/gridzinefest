@@ -17,11 +17,11 @@ function ListItem({ prefix, name, url }) {
   )
 }
 
-export default function GzfCard({ year, artist, lettering, location, details, links }) {
+export default function GzfCard({ year, artist, lettering, location, details, links, link }) {
   return (
-    <article class="gzf-card">
+    <article className="gzf-card">
       <img
-        class="gzf-card-image"
+        className="gzf-card-image"
         loading="eager"
         decoding="async"
         src={`/posters/gzf-${year}-card.jpg`}
@@ -34,7 +34,20 @@ export default function GzfCard({ year, artist, lettering, location, details, li
         <ListItem prefix="Poster art: " {...artist} />
         {lettering && <ListItem prefix="Lettering: " {...lettering} />}
         {location && <ListItem prefix="Location:" {...location} />}
-        {details && <li><span class="details">{details}</span></li>}
+        {details && <li><span className="details">{details}</span></li>}
+        {(links || []).map((link) => (
+          <li>
+            {link.prefix ? link.prefix + " " : ""}
+            <a key={link.url} href={link.url}>{link.text}</a>
+          </li>
+        ))}
+        {link && (
+          <li>
+            <a className="btn btn-accent deets-link" href={link}>
+              tabler list & deets
+            </a>
+          </li>
+        )}
       </ul>
     </article>
   );

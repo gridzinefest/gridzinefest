@@ -50,6 +50,14 @@ const events = [
       name: "Church & State",
       url: "https://www.cs1893.com/",
     },
+    links: [
+      {
+        url: "https://krcl.org/blog/no-kings-ready-to-dance-and-sing-resistance/",
+        prefix: "Listen to us on",
+        text: "KRCL RadioACTive",
+      }
+    ],
+    link: "/events/2026",
   },
   {
     year: 2025,
@@ -61,6 +69,18 @@ const events = [
       name: "Church & State",
       url: "https://www.cs1893.com/",
     },
+    links: [
+      {
+        url: "https://www.slugmag.com/community/the-revolution-will-be-photocopied-get-ready-for-grid-zine-fest-2025/",
+        prefix: "Check out our interview with",
+        text: "SLUG Magazine",
+      },
+      {
+        url: "https://krcl.org/blog/grassroots-activists-community-builders-on-the-mic-tonight/",
+        prefix: "Listen to us on",
+        text: "KRCL RadioACTive",
+      },
+    ]
   },
   {
     year: 2024,
@@ -71,6 +91,18 @@ const events = [
     location: {
       name: "Bryant Middle School",
     },
+    links: [
+      {
+        url: "https://podcasts.apple.com/us/podcast/s4e5-donna-and-bonnie-of-grid-zine-fest/id1386405014?i=1000654020195",
+        prefix: "Listen to us on",
+        text: "Long Arm Stapler Podcast",
+      },
+      {
+        url: "https://krcl.org/blog/no-more-manic-mondays-lets-get-out-and-about/",
+        prefix: "Listen to us on",
+        text: "KRCL RadioACTive",
+      },
+    ]
   },
   {
     year: 2023,
@@ -91,6 +123,13 @@ const events = [
       name: "Salt Lake Arts Academy",
       url: "https://www.slarts.org/",
     },
+    links: [
+      {
+        url: "https://www.slugmag.com/events/local-events/staples-folds-and-ink-grid-zine-fest-2022/",
+        prefix: "Photo essay by Tyson Call on",
+        text: "SLUG Magazine",
+      },
+    ],
   },
   {
     year: 2020,
@@ -107,6 +146,13 @@ const events = [
     location: {
       name: "Gallivan Hall",
     },
+    links: [
+      {
+        url: "https://www.upr.org/arts-and-culture/2020-06-19/grid-zine-fest-a-showcase-of-do-it-yourself-eclectic-alternative-printed-press",
+        prefix: "Check out our interview on",
+        text: "Utah Public Radio",
+      },
+    ],
   },
   {
     year: 2018,
@@ -117,6 +163,18 @@ const events = [
       name: "PUBLIK SPACE",
       url: "https://publikcoffee.com/publik-space",
     },
+    links: [
+      {
+        url: "https://www.slugmag.com/photos/grid-zine-fest-publik-coffee-04-14/",
+        prefix: "Check out the article on",
+        text: "SLUG Magazine",
+      },
+      {
+        url: "https://catalystmagazine.net/grid-zine-fest-review/",
+        prefix: "Check out the review from",
+        text: "Catalyst Magazine",
+      },
+    ],
   },
   {
     year: 2017,
@@ -131,6 +189,13 @@ const events = [
       name: "Salt Lake Arts Academy",
       url: "https://www.slarts.org/",
     },
+    links: [
+      {
+        url: "https://www.slugmag.com/slugmag/grid-zine-fest/",
+        prefix: "Check out our interview on",
+        text: "SLUG Magazine",
+      },
+    ],
   },
 ];
 
@@ -140,15 +205,16 @@ const events = [
 const navigationLinks = [
   { text: "Home", path: "/" },
   { text: "About", path: "/about" },
-  {
-    text: "Events",
-    path: "/events",
-    // subpaths: [
-    //   { text: "2026", path: "/events/2026" },
-    //   { text: "2025", path: "/events/2025" },
-    //   { text: "2024", path: "/events/2024" },
-    // ]
-  },
+  { text: "Events", path: "/events" },
 ];
 
-export default { events, nextEvent, navigationLinks };
+// ============================================================
+// Defines the links in the events sub-navigation bar
+// ============================================================
+const eventNavigationLinks = [
+  { text: "2026", path: "/events/2026" },
+  // { text: "2025", path: "/events/2025" },
+  // { text: "2024", path: "/events/2024" },
+];
+
+export default { events, nextEvent, navigationLinks, eventNavigationLinks };
