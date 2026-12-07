@@ -28,11 +28,13 @@ export default function GzfEvent({ year }) {
           <details open>
             <summary>Organizers</summary>
 
-            <p class="hc-lede">
-              If you need any help throughout the fest, keep your eye out for one of our organizers!
-              They are all happy to help with anything you need. Some may be at their tables, others
-              will be walking around to assist.
-            </p>
+            {year === "2027" && (
+              <p className="hc-lede organizers-desc">
+                If you need any help throughout the fest, keep your eye out for one of our organizers!
+                They are all happy to help with anything you need. Some may be at their tables, others
+                will be walking around to assist.
+              </p>
+            )}
 
             <section>
               <div className="index tabler-index">
@@ -66,6 +68,15 @@ export default function GzfEvent({ year }) {
               </div>
             </section>
           </details>
+          <div class="poster-container">
+            <img
+              className="gzf-card-image"
+              loading="eager"
+              decoding="async"
+              src={`/posters/gzf-${year}.jpg`}
+              alt={`grid zine event poster ${year}`}
+            />
+          </div>
         </div>
       </div>
     </>
