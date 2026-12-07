@@ -19,8 +19,8 @@ export default function NewsletterSignup() {
   sender('a4274d6e9a6789')
 
   return (
-    <section class="newsletter-section">
-      <div class="sender-form-field" data-sender-form-id="bmZK69">
+    <section className="newsletter-section">
+      <div className="sender-form-field" data-sender-form-id="bmZK69">
       </div>
     </section>
   );

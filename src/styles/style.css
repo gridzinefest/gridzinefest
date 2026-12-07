@@ -18,17 +18,19 @@
   --font-size-sm: 0.95rem;
   --font-size-xl: 1.6rem;
   --font-size-xs: 0.8rem;
+  --font-size-xs-dyn: clamp(0.5rem, 1.5vw, 0.8rem);
+  --font-size-2xl: clamp(1.5rem, 1.1rem + 1vw, 2rem);
+  --font-size-3xl: clamp(2rem, 1.2rem + 2.4vw, 3.4rem);
+  --font-size-4xl: clamp(2.8rem, 1.2rem + 5vw, 6.2rem);
+  --font-size-5xl: clamp(1rem, 10vw, 8.5rem);
+  --font-size-6xl: clamp(2.8rem, 15vw, 10.2rem);
+  --font-size-base: 1.125rem;
   --color-neutral: #0a0a0a;
   --color-outline: #ff01e5ff;
   --color-overlay: color-mix(in oklab, #000000 40%, transparent);
   --color-primary: #111111;
   --color-surface: #ffffff;
   --divider-value: 3px solid var(--color-border);
-  --font-size-2xl: clamp(1.5rem, 1.1rem + 1vw, 2rem);
-  --font-size-3xl: clamp(2rem, 1.2rem + 2.4vw, 3.4rem);
-  --font-size-4xl: clamp(2.8rem, 1.2rem + 5vw, 6.2rem);
-  --font-size-5xl: clamp(1rem, 10vw, 8.5rem);
-  --font-size-base: 1.125rem;
   --shadow-level-1: 4px 4px 0 0 var(--color-neutral);
   --shadow-level-2: 7px 7px 0 0 var(--color-neutral);
   --shadow-level-3: 12px 12px 0 0 var(--color-neutral);
@@ -115,6 +117,7 @@ body {
   box-sizing: border-box;
   border-width: 0;
   border-style: solid;
+  overflow-anchor: none;
   -webkit-font-smoothing: antialiased;
 }
 

@@ -121,11 +121,16 @@
     align-items: flex-start;
     flex-direction: column;
   }
-}
-
-@media(max-width: 623px) {
+  .hc-foot-links {
+    display: flex;
+    flex-direction: column;
+  }
+  .hc-foot-link {
+    min-height: initial;
+  }
   .hc-foot-top {
     gap: var(--spacing-md);
     grid-template-columns: 1fr;
   }
 }
+

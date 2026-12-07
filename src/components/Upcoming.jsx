@@ -6,27 +6,27 @@ export default function Upcoming() {
   const event = config.nextEvent;
 
   return (
-    <section class="hc-dots upcoming">
-      <div class="upcoming-inner hc-wrap">
-        <div class="upcoming-copy">
-          <span class="hc-kicker">
+    <section className="hc-dots upcoming">
+      <div className="upcoming-inner hc-wrap">
+        <div className="upcoming-copy">
+          <span className="hc-kicker">
             {event.description}
           </span>
-          <p class="hc-lede upcoming-lede">
+          <p className="hc-lede upcoming-lede">
             {event.notes}
           </p>
-          <div class="hc-actions">
+          <div className="hc-actions">
             <a
               href={event.action.link}
               target="_blank"
               rel="noreferrer noopener"
-              class="hc-cta btn btn-primary"
+              className="hc-cta btn btn-primary"
             >
               <span>{event.action.text}</span>
             </a>
             <a
               href="https://www.instagram.com/gridzinefest"
-              class="hc-ghost btn btn-outline"
+              className="hc-ghost btn btn-outline"
             >
               <span>Grid's Instagram</span>
             </a>

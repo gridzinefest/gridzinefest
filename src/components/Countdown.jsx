@@ -19,16 +19,16 @@ const computeRemaining = (datetime) => {
 
 function Unit({ number, unit }) {
   return (
-    <div key={unit} class="countdown-unit">
-      <span class="countdown-unit-num">{fmt(number)}</span>
-      <span class="countdown-unit-name">{unit}</span>
+    <div key={unit} className="countdown-unit">
+      <span className="countdown-unit-num">{fmt(number)}</span>
+      <span className="countdown-unit-name">{unit}</span>
     </div>
   );
 }
 
 function Colon() {
   return (
-    <span class="countdown-colon">:</span>
+    <span className="countdown-colon">:</span>
   );
 }
 
@@ -45,24 +45,24 @@ export default function Countdown() {
   });
 
   return (
-    <div class="countdown-wrapper">
-      <div class="hc-tape countdown-tape-a"></div>
-      <div class="hc-tape-orange countdown-tape-b hc-tape"></div>
-      <div class="countdown-frame">
-        <div class="countdown-image-container">
+    <div className="countdown-wrapper">
+      <div className="hc-tape countdown-tape-a"></div>
+      <div className="hc-tape-orange countdown-tape-b hc-tape"></div>
+      <div className="countdown-frame">
+        <div className="countdown-image-container">
           <img
             loading="eager"
             decoding="async"
             alt="image"
             src="/gzf-church-400h.jpg"
-            class="countdown-image"
+            className="countdown-image"
           />
         </div>
-        <div class="countdown-container">
-          <h4 class="countdown-header">
+        <div className="countdown-container">
+          <h4 className="countdown-header">
             {label}
           </h4>
-          <div class="countdown-digits">
+          <div className="countdown-digits">
             <Unit number={rem.days} unit="days" />
             <Colon />
             <Unit number={rem.hours} unit="hrs" />
@@ -73,7 +73,7 @@ export default function Countdown() {
           </div>
         </div>
       </div>
-      <div class="countdown-sticker">
+      <div className="countdown-sticker">
         <div
           data-motion-preset="pop-in"
           data-motion-trigger="in-view"
@@ -94,7 +94,7 @@ export default function Countdown() {
             decoding="async"
             alt="image"
             src="/grid_logo_2024-200h.png"
-            class="countdown-sticker-image"
+            className="countdown-sticker-image"
           />
         </div>
       </div>
